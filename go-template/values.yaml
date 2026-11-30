@@ -1,0 +1,17 @@
+kind:
+  description: Test Chart used to test go functionality
+environment: non-prod
+
+replicaCount: 3
+image:
+  name: nginx
+  tag: 1.27.0
+
+service:
+  enabled: false
+  type: ClusterIP
+  port: 80
+
+containerPorts:
+  http: 80
+  
